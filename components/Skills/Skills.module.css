@@ -1,0 +1,106 @@
+.skills {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  background: var(--dark-mid);
+  scroll-snap-align: start;
+  padding: 100px 0;
+}
+
+.inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 6vw;
+}
+
+.labelWrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 48px;
+}
+.label {
+  font-size: 0.68rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--orange);
+  white-space: nowrap;
+}
+.line {
+  flex: 1;
+  height: 1px;
+  background: rgba(255,255,255,0.08);
+}
+
+.heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 3.2rem);
+  font-weight: 300;
+  color: var(--white);
+  line-height: 1.2;
+  margin-bottom: 60px;
+}
+.heading em {
+  font-style: italic;
+  color: var(--orange-warm);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 8px;
+  padding: 22px 24px;
+  backdrop-filter: blur(8px);
+  transition: border-color 0.3s, background 0.3s, transform 0.2s;
+}
+.card:hover {
+  border-color: rgba(232, 98, 26, 0.3);
+  background: rgba(232, 98, 26, 0.04);
+  transform: translateY(-3px);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.icon {
+  font-size: 1.1rem;
+  width: 30px;
+  text-align: center;
+  opacity: 0.85;
+}
+.skillName {
+  flex: 1;
+  font-size: 0.88rem;
+  font-weight: 400;
+  color: var(--white);
+  letter-spacing: 0.03em;
+}
+.level {
+  font-size: 0.7rem;
+  color: var(--orange);
+  font-family: var(--font-body);
+  font-weight: 300;
+}
+
+.barTrack {
+  height: 2px;
+  background: rgba(255,255,255,0.07);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.barFill {
+  height: 100%;
+  background: linear-gradient(to right, var(--orange), var(--orange-warm));
+  border-radius: 2px;
+  width: 0%;
+}
